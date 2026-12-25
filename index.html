@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171815">
+  <meta name="description" content="Claw Studio — design graphique, identité visuelle et direction artistique.">
+  <title>Claw Studio® — Design graphique</title>
+  <link rel="icon" type="image/png" sizes="1024x1024" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Claw Studio, accueil">
+      <img class="wordmark__logo" src="assets/logo.png" alt="" width="44" height="44">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+      <a href="#projets">Projets <span>06</span></a>
+      <a href="#studio">Le studio</a>
+      <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__meta">
+        <span class="hero__meta-location">STUDIO INDÉPENDANT <i></i> FRANCE</span>
+        <span class="hero__meta-discipline">IDENTITÉ · IMAGE · ÉDITION</span>
+      </div>
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">CLAW STUDIO <span>/</span> DESIGN GRAPHIQUE</p>
+          <h1 id="hero-title">Le graphisme<br>prend <em>position.</em></h1>
+          <div class="hero__intro">
+            <span class="hero__rule" aria-hidden="true"></span>
+            <p>Des images, des signes et des identités conçus avec caractère et attention au détail.</p>
+          </div>
+        </div>
+        <a class="hero__image" href="#projets" aria-label="Découvrir les projets, affiche Chamonix">
+          <span class="hero__image-index" aria-hidden="true">FIG. 01 <i></i> AFFICHE</span>
+          <img src="assets/chamonix.jpg" alt="Affiche Chamonix, photographie de montagne et composition typographique" fetchpriority="high">
+          <span class="hero__image-caption"><span>À LA UNE</span><span>CHAMONIX</span></span>
+        </a>
+      </div>
+      <div class="hero__foot">
+        <span>DES PROJETS SINGULIERS, UNE ATTENTION AU DÉTAIL.</span>
+        <a href="#projets">DÉFILER POUR EXPLORER <span aria-hidden="true">↓</span></a>
+      </div>
+      <span class="hero__index" aria-hidden="true">01<br>—<br>06</span>
+    </section>
+
+    <section class="work section" id="projets" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SÉLECTION / 06 VISUELS</p>
+          <h2 id="work-title">Des images<br>qui <em>font signe.</em></h2>
+        </div>
+        <p class="section-heading__note">Une sélection de créations graphiques.<br>Ouvrez un visuel pour le découvrir en grand.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project project--sign">
+          <button class="project__image project__image--sign" type="button" data-project="sign" aria-label="Voir le signe graphique en grand format">
+            <img src="assets/logo.png" alt="Logo Claw Studio" loading="lazy" decoding="async">
+            <span class="project__open" aria-hidden="true">↗</span>
+          </button>
+          <div class="project__caption">
+            <div><span class="project__kicker">SIGNE GRAPHIQUE</span><h3>Claw Studio</h3></div>
+            <span class="project__number">01</span>
+          </div>
+        </article>
+
+        <article class="project project--chamonix">
+          <button class="project__image project__image--poster" type="button" data-project="cities" data-image-index="0" aria-label="Voir l'affiche Chamonix en grand format">
+            <img src="assets/chamonix.jpg" alt="Affiche Chamonix avec photographie de montagne, typographie et cadre coloré" loading="lazy" decoding="async">
+            <span class="project__open" aria-hidden="true">↗</span>
+          </button>
+          <div class="project__caption">
+            <div><span class="project__kicker">SÉRIE · AFFICHES DE VILLES</span><h3>Chamonix</h3></div>
+            <span class="project__number">02</span>
+          </div>
+        </article>
+
+        <article class="project project--barcelona">
+          <button class="project__image project__image--poster" type="button" data-project="cities" data-image-index="1" aria-label="Voir l'affiche Barcelona en grand format">
+            <img src="assets/Barcelona.jpg" alt="Affiche Barcelona, composition typographique et photographie de la ville" loading="lazy" decoding="async">
+            <span class="project__open" aria-hidden="true">↗</span>
+          </button>
+          <div class="project__caption">
+            <div><span class="project__kicker">SÉRIE · AFFICHES DE VILLES</span><h3>Barcelona</h3></div>
+            <span class="project__number">03</span>
+          </div>
+        </article>
+
+        <article class="project project--berlin">
+          <button class="project__image project__image--poster" type="button" data-project="cities" data-image-index="2" aria-label="Voir l'affiche Berlin en grand format">
+            <img src="assets/Berlin.jpg" alt="Affiche Berlin avec la Fernsehturm au crépuscule" loading="lazy" decoding="async">
+            <span class="project__open" aria-hidden="true">↗</span>
+          </button>
+          <div class="project__caption">
+            <div><span class="project__kicker">SÉRIE · AFFICHES DE VILLES</span><h3>Berlin</h3></div>
+            <span class="project__number">04</span>
+          </div>
+        </article>
+
+        <article class="project project--como">
+          <button class="project__image project__image--poster" type="button" data-project="cities" data-image-index="3" aria-label="Voir l'affiche Como en grand format">
+            <img src="assets/como.jpg" alt="Affiche Como, lac et montagnes dans une composition graphique" loading="lazy" decoding="async">
+            <span class="project__open" aria-hidden="true">↗</span>
+          </button>
+          <div class="project__caption">
+            <div><span class="project__kicker">SÉRIE · AFFICHES DE VILLES</span><h3>Como</h3></div>
+            <span class="project__number">05</span>
+          </div>
+        </article>
+
+        <article class="project project--patagonia">
+          <button class="project__image project__image--application" type="button" data-project="patagonia" aria-label="Voir la série de visuels outdoor en grand format">
+            <img src="assets/patagonia 7.jpg" alt="Visuel de casquette écrue et rose avec logo Patagonia" loading="lazy" decoding="async">
+            <span class="project__open" aria-hidden="true">↗</span>
+            <span class="project__image-label">SÉRIE DE VISUELS</span>
+          </button>
+          <div class="project__caption">
+            <div><span class="project__kicker">UNIVERS OUTDOOR</span><h3>Patagonia</h3></div>
+            <span class="project__number">06</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="studio section" id="studio" aria-labelledby="studio-title">
+      <div class="studio__label"><span class="eyebrow">LE STUDIO</span><span>CLAW STUDIO · FRANCE</span></div>
+      <div class="studio__content">
+        <h2 id="studio-title">Une idée claire.<br>Une image <em>juste.</em></h2>
+        <p>Claw Studio développe un univers graphique autour de l'identité visuelle, de l'affiche et de la composition. Une approche libre, attentive aux formes, aux images et aux détails.</p>
+      </div>
+      <span class="studio__aside" aria-hidden="true">CLAW<br>STUDIO</span>
+    </section>
+
+    <section class="services section" aria-labelledby="services-title">
+      <div class="section-heading section-heading--services">
+        <div><p class="eyebrow">CHAMPS D’INTERVENTION</p><h2 id="services-title">Le fond et<br><em>la forme.</em></h2></div>
+        <p class="section-heading__note">Trois pratiques au service<br>d’un même langage visuel.</p>
+      </div>
+      <ul class="service-list">
+        <li><span>01</span><h3>Identité visuelle</h3><p>Logotype, signes et système graphique.</p><span class="service-list__arrow" aria-hidden="true">↗</span></li>
+        <li><span>02</span><h3>Direction artistique</h3><p>Recherche de concepts et construction d'un univers visuel.</p><span class="service-list__arrow" aria-hidden="true">↗</span></li>
+        <li><span>03</span><h3>Design graphique</h3><p>Affiche, composition et supports imprimés ou digitaux.</p><span class="service-list__arrow" aria-hidden="true">↗</span></li>
+      </ul>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="contact__top"><p class="eyebrow">UN PROJET EN TÊTE ?</p><span>CLAW STUDIO</span></div>
+      <h2 id="contact-title">Faire place<br>aux <em>bonnes idées.</em></h2>
+      <div class="contact__bottom">
+        <p>Pour une identité, une image<br>ou simplement pour échanger.</p>
+        <div class="contact__links">
+          <a href="mailto:clawstudio74@gmail.com">CLAWSTUDIO74@GMAIL.COM <span aria-hidden="true">↗</span></a>
+          <a href="tel:+33788285640">07 88 28 56 40 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#top" aria-label="Claw Studio, retour en haut"><img class="wordmark__logo" src="assets/logo.png" alt="" width="44" height="44"></a>
+    <span>STUDIO INDÉPENDANT · DESIGN GRAPHIQUE</span>
+    <a href="https://www.instagram.com/clawstudio74/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+    <a href="#top">RETOUR EN HAUT ↑</a>
+  </footer>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog__shell">
+      <div class="dialog__top">
+        <p class="eyebrow" id="dialog-kicker"></p>
+        <button class="dialog__close" type="button" aria-label="Fermer la présentation">FERMER <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="dialog__media">
+        <button class="dialog__step dialog__step--previous" type="button" aria-label="Visuel précédent">←</button>
+        <img class="dialog__image" src="" alt="">
+        <button class="dialog__step dialog__step--next" type="button" aria-label="Visuel suivant">→</button>
+      </div>
+      <div class="dialog__bottom">
+        <div><h2 id="dialog-title"></h2><p class="dialog__description"></p></div>
+        <span class="dialog__count" aria-live="polite"></span>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
